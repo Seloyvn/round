@@ -31,6 +31,9 @@ RoundCore/out/
 Plugins/**/Binaries/
 Plugins/**/Intermediate/
 
+# Local EOS configuration
+/Config/UserEngine.ini
+
 # Unreal map build data
 *_BuiltData.uasset
 

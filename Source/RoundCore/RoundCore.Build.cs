@@ -6,6 +6,7 @@ public class RoundCore : ModuleRules
     public RoundCore(ReadOnlyTargetRules Target) : base(Target)
     {
         PCHUsage = PCHUsageMode.NoPCHs;
+        bEnableExceptions = true;
         string ProjectRoot = Path.GetFullPath(Path.Combine(ModuleDirectory, "../../"));
         PublicSystemIncludePaths.Add(Path.Combine(ProjectRoot, "RoundCore", "include"));
 
